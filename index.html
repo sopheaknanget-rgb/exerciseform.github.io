@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login System</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <style>
+      body {
+        font-family: "Kantumruy Pro", "Hanuman", sans-serif;
+        background-color: #f0f2f5;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+      }
+
+      .login-container {
+        background-color: #ffffff;
+        padding: 35px 40px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        width: 100%;
+        max-width: 360px;
+        text-align: center;
+      }
+
+      .brand-icon {
+        font-size: 50px;
+        color: #2563eb;
+        margin-bottom: 10px;
+        display: inline-block;
+      }
+
+      h2 {
+        color: #1e3a8a;
+        margin-top: 5px;
+        margin-bottom: 25px;
+        font-size: 22px;
+      }
+
+      label {
+        display: block;
+        text-align: left;
+        font-weight: bold;
+        margin-top: 15px;
+        margin-bottom: 5px;
+        color: #4b5563;
+        font-size: 14px;
+      }
+
+      input[type="email"],
+      input[type="password"] {
+        width: 100%;
+        padding: 10px 12px;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+        box-sizing: border-box;
+        font-family: inherit;
+        font-size: 14px;
+        transition: border-color 0.2s;
+      }
+
+      input[type="email"]:focus,
+      input[type="password"]:focus {
+        border-color: #2563eb;
+        outline: none;
+      }
+
+      button[type="submit"] {
+        width: 100%;
+        background-color: #2563eb;
+        color: white;
+        border: none;
+        padding: 12px;
+        border-radius: 6px;
+        font-family: inherit;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        margin-top: 20px;
+        transition: background-color 0.2s;
+      }
+
+      button[type="submit"]:hover {
+        background-color: #1d4ed8;
+      }
+
+      .divider {
+        margin: 25px 0 15px 0;
+        font-size: 13px;
+        color: #9ca3af;
+        position: relative;
+      }
+
+      .social-icons {
+        margin-bottom: 20px;
+      }
+
+      .social-icons i {
+        font-size: 28px;
+        margin: 0 10px;
+        cursor: pointer;
+        transition:
+          transform 0.2s,
+          color 0.2s;
+      }
+
+      .fa-facebook,
+      .fa-square-facebook {
+        color: #1877f2;
+      }
+      .fa-google {
+        color: #ea4335;
+      }
+      .fa-apple {
+        color: #000000;
+      }
+
+      .social-icons i:hover {
+        transform: scale(1.15);
+      }
+
+      .help-link {
+        display: inline-block;
+        margin-top: 10px;
+        color: #6b7280;
+        text-decoration: none;
+        font-size: 13px;
+      }
+
+      .help-link:hover {
+        text-decoration: underline;
+        color: #2563eb;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="login-container">
+      <i class="fa-solid fa-user-lock brand-icon"></i>
+      <h2>សូមស្វាគមន៍មកកាន់ប្រព័ន្ធ</h2>
+
+      <form>
+        <label for="email">អុីម៉ែលចូលប្រើប្រាស់</label>
+        <input
+          type="email"
+          name="email"
+          id="email"
+          required
+          placeholder="example@gmail.com"
+        />
+
+        <label for="password">លេខសម្ងាត់ចូលប្រើប្រាស់</label>
+        <input
+          type="password"
+          name="password"
+          id="password"
+          minlength="8"
+          maxlength="12"
+          required
+          placeholder="••••••••"
+        />
+
+        <button type="submit">ចូលគណនី</button>
+      </form>
+
+      <div class="divider">បន្តជាមួយ</div>
+
+      <div class="social-icons">
+        <i class="fa-brands fa-square-facebook"></i>
+        <i class="fa-brands fa-google"></i>
+        <i class="fa-brands fa-apple"></i>
+      </div>
+
+      <a href="https://support.google.com/" class="help-link" target="_blank"
+        >ត្រូវការជំនួយ?</a
+      >
+    </div>
+  </body>
+</html>
